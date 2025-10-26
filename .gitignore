@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local environment
+.env
+.venv/
+
+# Logs and debug
+*.log
+exolyt_*.html
+exolyt_screenshot.png
+
+# Credentials and sessions
+exolyt_credentials.json
+exolyt_cookies.json
+
+# OS/Editor files
+.DS_Store
+Thumbs.db
+.vscode/
